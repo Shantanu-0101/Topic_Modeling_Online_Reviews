@@ -1,2 +1,2 @@
 # Topic_Modeling_Online_Reviews
-NLP Projects
+blog link : https://www.analyticsvidhya.com/blog/2018/10/mining-online-reviews-topic-modeling-lda/
